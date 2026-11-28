@@ -1,7 +1,5 @@
 # Jr. Pen. 16.3. Python Building Scripts
 
-# **3. Python: Building Scripts**
-
 ### Task 1 - Introduction
 
 In this room, we will learn how to *assemble* those building blocks into real programs. Consider the difference between knowing individual musical notes and being able to play a song. In Core Concepts, you learned the notes. In this room, you will play the song. Specifically, we will cover four capabilities that separate a code snippet from a real script: **functions** for organizing and reusing logic, **error handling** for building resilience, **file I/O** for reading input and writing output, and **libraries** for leveraging code that others have already written. By the end, we will combine every concept from both rooms into a single, working **Password Strength Checker**: a tool that evaluates passwords against length requirements, character variety rules, and a common-passwords wordlist.
